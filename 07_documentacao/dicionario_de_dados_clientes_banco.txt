@@ -1,0 +1,44 @@
+# 📘 Dicionário de Dados — clientes_banco
+
+Este dataset contém informações de perfil e comportamento de clientes de um banco, incluindo detalhes demográficos e dados relacionados à atividade bancária. O objetivo é fornecer insights sobre os fatores que podem influenciar o padrão de default (inadimplência) dos clientes.
+
+---
+
+## 🧾 Estrutura da Tabela: `clientes_banco`
+
+| Coluna                  | Tipo de Dado     | Descrição                                                                 |
+|-------------------------|------------------|---------------------------------------------------------------------------|
+| `id`                    | Inteiro          | Identificador único para cada cliente                                     |
+| `default`               | Binário (0/1)    | Indica se o cliente entrou em default (1 = sim, 0 = não)                  |
+| `idade`                 | Inteiro          | Idade do cliente em anos                                                  |
+| `sexo`                  | Texto            | Gênero do cliente (ex: Masculino, Feminino)                               |
+| `dependentes`           | Inteiro          | Número de dependentes que o cliente possui                                |
+| `escolaridade`          | Texto            | Nível de escolaridade (ex: Ensino Médio, Superior, Pós-graduação)         |
+| `estado_civil`          | Texto            | Estado civil do cliente (ex: Solteiro, Casado, Divorciado)                |
+| `salario_anual`         | Decimal          | Renda anual do cliente                                                    |
+| `tipo_cartao`           | Texto            | Tipo de cartão de crédito (ex: Azul, Ouro, Platina)                       |
+| `meses_relacionamento`  | Inteiro          | Meses de relacionamento com o banco                                       |
+| `qtd_produtos`          | Inteiro          | Quantidade de produtos que o cliente possui com o banco                   |
+| `iteracoes_12m`         | Inteiro          | Número de interações com o banco nos últimos 12 meses                     |
+| `meses_inativo_12m`     | Inteiro          | Meses em que o cliente esteve inativo nos últimos 12 meses                |
+| `limite_credito`        | Decimal          | Limite de crédito disponível para o cliente                               |
+| `valor_transacoes_12m`  | Decimal          | Valor total das transações nos últimos 12 meses                           |
+| `qtd_transacoes_12m`    | Inteiro          | Quantidade total de transações nos últimos 12 meses                       |
+
+---
+
+## 📌 Observações
+
+- **Fonte dos dados**: Banco fictício para fins analíticos
+- **Atualização**: Dataset estático
+- **Finalidade**: Análise de perfil e risco de inadimplência
+- **Formato original**: `.csv` compactado em `.zip`
+
+---
+
+## 🗂 Localização no Projeto
+
+Este dicionário está armazenado em:  
+`07_documentacao/dicionario_clientes_banco.md`
+
+---
